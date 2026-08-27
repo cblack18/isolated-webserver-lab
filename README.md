@@ -4,6 +4,7 @@
 This project involves the creation of a small-scale virtual network designed to host a secure web server behind a dedicated firewall. The primary goal was to implement **Network Address Translation (NAT)** and **Port Forwarding** to allow external WAN traffic to access a private internal web server.
 
 The lab provides hands-on experience with routing, DHCP, and firewall rule configuration in a controlled, isolated environment.
+
 ![Network diagram](network-diagram.png)
 ## Materials
 * **VMware Workstation Pro**: used to create and manage the pfSense and Linux Mint virtual machines
